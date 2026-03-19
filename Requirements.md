@@ -1,20 +1,32 @@
-A calendar app used to track events and task items. 
+# Requirements
 
-What are events?
-Events occupy a certain time slot, say between 11am to 12am. Events can be edited, skipped, rescheduled or deleted. Once the time slot is over the event is over.
-Examples; A friend's wedding, a meeting, a movie screening etc.
-An event can be recurring.
-Example: Daily Standup Meeting
+A calendar application for tracking events and tasks.
 
-What are tasks?
-Tasks are actionable items you check off. They won't be over until the user takes an action on it. The tasks can be edited, be marked as done, rescheduled to another date, mark as won't do or can be deleted.
-Examples: Buy vegetables
-A task can be recurring
-Example: Pay the phone bill every month
+## Domain Concepts
 
-I need to see how many pending tasks and events I have per day and per week.
-I need to see a monthly view of the calendar and a schedule view (a chronological list of upcoming events/tasks)
-I need to be able to click a certain date and create either an event or task.
-I need to see the agenda of a day in a sidebar when I click a certain date.
+**Events** — Time-bound items that occupy a specific slot (e.g., "Team standup 11am–12pm"). Events end when their time slot passes. Can be recurring.
+Actions: edit, skip, reschedule, delete.
 
-I want the application looking modern and sleek, not too crowded but no wasted space. I need to be able to work fast in it.
+**Tasks** — Actionable checklist items with no fixed time slot (e.g., "Buy vegetables"). Tasks persist until the user acts on them. Can be recurring.
+Actions: edit, mark done, reschedule, mark as won't do, delete.
+
+## Views
+
+- **Monthly calendar view** — Grid displaying the full month with event/task indicators per day.
+- **Schedule view** — Chronological list of upcoming events and tasks.
+- **Day agenda sidebar** — Shown on date click; displays all events and tasks for that day.
+
+## Interactions
+
+- **Date click** — Clicking a date in the monthly view opens the day agenda sidebar and provides an option to create an event or task.
+- **Event creation** — User selects a date, chooses "Event", sets a title, start time, end time, and optionally sets recurrence.
+- **Task creation** — User selects a date, chooses "Task", sets a title, and optionally sets recurrence.
+- **Event actions** — User can edit, skip (for recurring), reschedule to another date/time, or delete an event.
+- **Task actions** — User can edit, mark as done, reschedule to another date, mark as won't do, or delete a task.
+- **Pending counts** — Daily and weekly counts of pending tasks and events are always visible in the calendar view.
+- **View switching** — User can toggle between monthly calendar view and schedule view.
+
+## Design Goals
+
+- Modern, sleek UI. Not crowded, no wasted space.
+- Optimized for fast workflows.
