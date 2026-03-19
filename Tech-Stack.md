@@ -2,7 +2,7 @@
 
 ## Frontend
 
-- **React** (with Vite) — UI framework and build tooling
+- **React** (with Vite, pnpm) — UI framework and build tooling
 - **Tailwind CSS** — Utility-first styling
 - **Redux Toolkit + RTK Query** — State management and API layer
 - **MSW** — API mocking for development
